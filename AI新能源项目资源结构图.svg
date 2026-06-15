@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F9FAFB"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2F80ED"/>
+      <stop offset="100%" stop-color="#155EEF"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12B76A"/>
+      <stop offset="100%" stop-color="#039855"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F79009"/>
+      <stop offset="100%" stop-color="#DC6803"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7A5AF8"/>
+      <stop offset="100%" stop-color="#5925DC"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1D2939" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L12,7 L2,12 Z" fill="#667085"/>
+    </marker>
+    <style>
+      .title { font: 700 42px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #101828; }
+      .subtitle { font: 400 22px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #475467; }
+      .card-title { font: 700 24px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #101828; }
+      .card-text { font: 400 17px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #475467; }
+      .white-title { font: 700 24px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #FFFFFF; }
+      .white-text { font: 400 17px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #EAECF0; }
+      .small { font: 400 15px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #667085; }
+      .tag { font: 700 14px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #5925DC; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <text x="80" y="78" class="title">AI+新能源项目资源结构</text>
+  <text x="80" y="118" class="subtitle">以现有合作资源和自有工程能力为底座，按方向补齐专家、算法、数据和试点客户</text>
+
+  <!-- Resource cards -->
+  <g filter="url(#shadow)">
+    <rect x="80" y="170" width="330" height="250" rx="22" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <rect x="80" y="170" width="330" height="10" rx="5" fill="url(#blue)"/>
+    <text x="112" y="218" class="card-title">行业合作资源</text>
+    <text x="112" y="262" class="card-text">
+      <tspan x="112" dy="0" font-weight="700" fill="#101828">中恒博瑞</tspan><tspan>：电网侧软件</tspan>
+      <tspan x="112" dy="30">科研课题 / 仿真分析</tspan>
+      <tspan x="112" dy="30" font-weight="700" fill="#101828">中恒电气</tspan><tspan>：储能 / 电源</tspan>
+      <tspan x="112" dy="30">算电协同 / 电力装备场景</tspan>
+    </text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="450" y="170" width="330" height="250" rx="22" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <rect x="450" y="170" width="330" height="10" rx="5" fill="url(#green)"/>
+    <text x="482" y="218" class="card-title">学研资源</text>
+    <text x="482" y="262" class="card-text">
+      <tspan x="482" dy="0" font-weight="700" fill="#101828">华北电力大学等</tspan>
+      <tspan x="482" dy="30">专家背书 / 理论支撑</tspan>
+      <tspan x="482" dy="30">联合申报 / 评测方法</tspan>
+      <tspan x="482" dy="30">标准与人才补充</tspan>
+    </text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="820" y="170" width="330" height="250" rx="22" fill="#FFFFFF" stroke="#D0D5DD"/>
+    <rect x="820" y="170" width="330" height="10" rx="5" fill="url(#amber)"/>
+    <text x="852" y="218" class="card-title">AI 工程/软件工程能力</text>
+    <text x="852" y="262" class="card-text">
+      <tspan x="852" dy="0">算力平台 / 数据工程</tspan>
+      <tspan x="852" dy="30">模型评测 / Agent 构建</tspan>
+      <tspan x="852" dy="30">通用软件交付</tspan>
+      <tspan x="852" dy="30">方案统筹 / 私有化部署</tspan>
+    </text>
+  </g>
+
+  <g>
+    <rect x="1190" y="170" width="330" height="250" rx="22" fill="#F4F3FF" stroke="#7A5AF8" stroke-width="2.5" stroke-dasharray="10 8"/>
+    <rect x="1190" y="170" width="330" height="10" rx="5" fill="url(#purple)"/>
+    <text x="1222" y="218" class="card-title">按需补充资源</text>
+    <rect x="1374" y="196" width="112" height="30" rx="15" fill="#FFFFFF" stroke="#D6BBFB"/>
+    <text x="1392" y="216" class="tag">待补齐</text>
+    <text x="1222" y="262" class="card-text">
+      <tspan x="1222" dy="0">电力交易专家</tspan>
+      <tspan x="1222" dy="30">算法人才 / 运筹优化</tspan>
+      <tspan x="1222" dy="30">真实业务数据</tspan>
+      <tspan x="1222" dy="30">首个试点客户</tspan>
+    </text>
+  </g>
+
+  <!-- Central capability layer -->
+  <path d="M245 440 L245 500" stroke="#98A2B3" stroke-width="3" marker-end="url(#arrow)" fill="none"/>
+  <path d="M615 440 L615 500" stroke="#98A2B3" stroke-width="3" marker-end="url(#arrow)" fill="none"/>
+  <path d="M985 440 L985 500" stroke="#98A2B3" stroke-width="3" marker-end="url(#arrow)" fill="none"/>
+  <path d="M1355 440 L1355 500" stroke="#98A2B3" stroke-width="3" marker-end="url(#arrow)" fill="none"/>
+
+  <rect x="245" y="510" width="1110" height="92" rx="22" fill="#101828"/>
+  <text x="285" y="550" class="white-title">共同形成的项目能力底座</text>
+  <text x="285" y="585" class="white-text">场景入口 + 专家知识 + 数据样本 + AI/软件工程 + 按需算法能力</text>
+
+  <!-- Direction chips -->
+  <path d="M800 610 L800 665" stroke="#98A2B3" stroke-width="3" marker-end="url(#arrow)" fill="none"/>
+  <text x="80" y="710" class="card-title">支撑候选方向</text>
+
+  <rect x="80" y="740" width="330" height="78" rx="18" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <text x="112" y="772" class="card-text">新能源/储能交易辅助</text>
+  <text x="112" y="800" class="small">经营复盘 / 报价辅助 / 仿真回测</text>
+
+  <rect x="450" y="740" width="330" height="78" rx="18" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <text x="482" y="772" class="card-text">功率预测与不确定性预测</text>
+  <text x="482" y="800" class="small">集群预测 / 极端天气 / 交易输入</text>
+
+  <rect x="820" y="740" width="330" height="78" rx="18" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <text x="852" y="772" class="card-text">业务 Agent 工具层</text>
+  <text x="852" y="800" class="small">交易复盘 / 资料整理 / 工单草案</text>
+
+  <rect x="1190" y="740" width="330" height="78" rx="18" fill="#FFFFFF" stroke="#D0D5DD"/>
+  <text x="1222" y="772" class="card-text">运维巡检与上层调度</text>
+  <text x="1222" y="800" class="small">任务调度 / 缺陷闭环 / 工单流转</text>
+</svg>
